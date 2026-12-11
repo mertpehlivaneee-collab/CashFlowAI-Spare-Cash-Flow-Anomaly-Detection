@@ -28,7 +28,7 @@ def load_summary() -> dict:
 
 def load_dashboard_sample() -> pd.DataFrame:
     return pq.read_table(
-        package_root() / "03_Results/dashboard_sample.parquet"
+        package_root() / "02_Data/validation_sample.parquet"
     ).to_pandas()
 
 

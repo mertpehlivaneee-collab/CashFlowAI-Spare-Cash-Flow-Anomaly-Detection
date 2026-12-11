@@ -50,13 +50,6 @@ python -m venv .venv
 .\01_Application\run_dashboard.ps1 -Python .\.venv\Scripts\python.exe
 ```
 
-## Documentation
-
-- `04_Documentation/TECHNICAL_REPORT.pdf`
-- `04_Documentation/FINAL_EXPLANATION_REPORT.pdf`
-- `04_Documentation/PROBLEM_RECOMMENDATION.pdf`
-- `04_Documentation/MODEL_CARD.md`
-
 ## Limitations
 
 Synthetic data only. An anomaly is not proof of financial distress, an

@@ -43,12 +43,10 @@ Open the URL printed by Streamlit.
 - `01_Application/` — Streamlit dashboard
 - `02_Model/` — selected model, feature schema and sample batch input
 - `03_Results/` — metrics, threshold calibration, figures and predictions
-- `04_Documentation/` — report, model card and problem definition
-- `05_Screenshots/` — dashboard screenshots
+- `02_Data/` — pseudonymized validation sample used by the dashboard
 - `06_Validation/` — package verification
 - `07_Reproduction/` — non-deep-learning benchmark and training code
 
 The data are synthetic. The test period remains locked.
 
-For the complete English walkthrough, read
-`04_Documentation/FINAL_EXPLANATION_REPORT.pdf`.
+The trained model and 64-feature schema are under `02_Model`.

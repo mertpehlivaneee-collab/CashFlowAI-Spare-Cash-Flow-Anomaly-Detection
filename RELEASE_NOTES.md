@@ -10,7 +10,6 @@ primary next-week cash-flow forecasting repository.
 - Dashboard-ready pseudonymized sample
 - Final validation metrics and threshold calibration
 - Streamlit dashboard
-- Technical report, model card and recommendation report
 - Reproduction code
 
 ## Not included

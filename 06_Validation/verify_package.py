@@ -30,11 +30,8 @@ def main() -> int:
         "02_Model/lgbm_anomaly.txt",
         "02_Model/feature_schema.json",
         "03_Results/final_model_summary.json",
-        "03_Results/dashboard_sample.parquet",
+        "02_Data/validation_sample.parquet",
         "03_Results/model_selection_metrics.csv",
-        "04_Documentation/TECHNICAL_REPORT.pdf",
-        "04_Documentation/FINAL_EXPLANATION_REPORT.pdf",
-        "06_Validation/LANGUAGE_AND_REPOSITORY_VERIFICATION.md",
     ]
     missing = [name for name in required if not (ROOT / name).is_file()]
     if missing:
@@ -56,7 +53,7 @@ def main() -> int:
     )
     assert booster.num_feature() == len(schema["features"]) == 64
     sample = pq.read_table(
-        ROOT / "03_Results/dashboard_sample.parquet"
+        ROOT / "02_Data/validation_sample.parquet"
     ).to_pandas()
     assert sample["pseudonym"].nunique() == 5_000
     assert sample["probability"].between(0, 1).all()
