@@ -33,6 +33,8 @@ def main() -> int:
         "03_Results/dashboard_sample.parquet",
         "03_Results/model_selection_metrics.csv",
         "04_Documentation/TECHNICAL_REPORT.pdf",
+        "04_Documentation/FINAL_EXPLANATION_REPORT.pdf",
+        "06_Validation/LANGUAGE_AND_REPOSITORY_VERIFICATION.md",
     ]
     missing = [name for name in required if not (ROOT / name).is_file()]
     if missing:

@@ -49,3 +49,6 @@ Open the URL printed by Streamlit.
 - `07_Reproduction/` — non-deep-learning benchmark and training code
 
 The data are synthetic. The test period remains locked.
+
+For the complete English walkthrough, read
+`04_Documentation/FINAL_EXPLANATION_REPORT.pdf`.

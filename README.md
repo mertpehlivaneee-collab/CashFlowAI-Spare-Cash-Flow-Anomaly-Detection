@@ -53,6 +53,7 @@ python -m venv .venv
 ## Documentation
 
 - `04_Documentation/TECHNICAL_REPORT.pdf`
+- `04_Documentation/FINAL_EXPLANATION_REPORT.pdf`
 - `04_Documentation/PROBLEM_RECOMMENDATION.pdf`
 - `04_Documentation/MODEL_CARD.md`
 
