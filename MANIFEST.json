@@ -1,0 +1,203 @@
+{
+  "file_count": 39,
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "b12d0007e15b6b79c8901956a3bfcf707e9a9676698d4364619937561970f8f3",
+      "size_bytes": 78
+    },
+    {
+      "path": "01_Application/app.py",
+      "sha256": "77679c9601c8e91c84ed0801e0343060aa50d601b13d1a5a392cab814e10698a",
+      "size_bytes": 14670
+    },
+    {
+      "path": "01_Application/requirements.txt",
+      "sha256": "06e0e02f599ce31943bf6a90bd4a20c939a6d455f9d92daeeed84c9eb21aa41f",
+      "size_bytes": 91
+    },
+    {
+      "path": "01_Application/run_dashboard.ps1",
+      "sha256": "a169b2ba24e7f9c8eb1c56c4581ca2a8ed6f1fe4137ec36e1a5438b6639d1d77",
+      "size_bytes": 256
+    },
+    {
+      "path": "01_Application/spare_data.py",
+      "sha256": "bbca7bcdf34689dd584da0649bf512913739c8157f7f5303e42296be1a9cd6f4",
+      "size_bytes": 1548
+    },
+    {
+      "path": "02_Model/feature_schema.json",
+      "sha256": "aaae0837988481b79fc439bb7f25701f682faef327a64f4111ea373b28505ce7",
+      "size_bytes": 1877
+    },
+    {
+      "path": "02_Model/lgbm_anomaly.txt",
+      "sha256": "b78e8228197438c9f6959681fe444468c93770b0ada2e2515f96eb1fac124665",
+      "size_bytes": 4477727
+    },
+    {
+      "path": "02_Model/model_card.json",
+      "sha256": "65907e0af7a3240c6b3d1d1447278b325f8ddfd698ffd3334aeea9600ee9fc4b",
+      "size_bytes": 816
+    },
+    {
+      "path": "02_Model/sample_model_input.csv",
+      "sha256": "a14fa87f1d96b226f49987564afa26537378824cd689865b18db42264f8aa307",
+      "size_bytes": 4139
+    },
+    {
+      "path": "03_Results/dashboard_sample.parquet",
+      "sha256": "256556e23ec46759d0f32e878ebe97f10f50d9f98a0b91e18adeea8aa496e5d4",
+      "size_bytes": 1896851
+    },
+    {
+      "path": "03_Results/feature_importance.csv",
+      "sha256": "4d3249a377c134ead813a6abd41d3f4de90184bef7ddb2279d34070d240a3b76",
+      "size_bytes": 2814
+    },
+    {
+      "path": "03_Results/figures/confusion_matrix.png",
+      "sha256": "71eeaa96af9005de5353eb8e4e4fa536ceffddc8cbb5d128d355c78014ff7e79",
+      "size_bytes": 36991
+    },
+    {
+      "path": "03_Results/figures/model_comparison.png",
+      "sha256": "ae1293f33ab322ec796a348cb05ae9950204bf1889ff4aaed74df34394c079cb",
+      "size_bytes": 33193
+    },
+    {
+      "path": "03_Results/figures/precision_recall_curve.png",
+      "sha256": "ae4362c190393e163cfb62cab0a7c07e40368580a67709cb9837192877995aa3",
+      "size_bytes": 46461
+    },
+    {
+      "path": "03_Results/figures/roc_curve.png",
+      "sha256": "0c223f2eac630cd945f865b55497ee25b66229aa341c1d9114c3457cbfae0559",
+      "size_bytes": 51240
+    },
+    {
+      "path": "03_Results/figures/threshold_calibration.png",
+      "sha256": "6839c574411416bf7e6464e9ffb5caede9f5559c85aa6d0ff3613a8c4d2bfbd9",
+      "size_bytes": 87688
+    },
+    {
+      "path": "03_Results/final_model_summary.json",
+      "sha256": "93a972e8f68b1f88806e87e4882d5383df23c01eeb0f81d4418e7a4653eee203",
+      "size_bytes": 4503
+    },
+    {
+      "path": "03_Results/final_validation_predictions.parquet",
+      "sha256": "5ce2f9bdf2530a762820171d7cd8e4f2132e5505a13a683b75a554cd822fbffd",
+      "size_bytes": 20272974
+    },
+    {
+      "path": "03_Results/lightgbm_best_parameters.json",
+      "sha256": "0dda213348523374f89496787426538fd52a6768e7137bf6abc42283575a622c",
+      "size_bytes": 263
+    },
+    {
+      "path": "03_Results/lightgbm_tuning_history.csv",
+      "sha256": "260bb4be235adaf1857873a42de0d216772fa6933cac959c2b576d78d080a3ac",
+      "size_bytes": 1840
+    },
+    {
+      "path": "03_Results/model_selection_metrics.csv",
+      "sha256": "ba52fab81b2fce47134f2b026a5a7a70afb700becde4dca838084470cb2da584",
+      "size_bytes": 1412
+    },
+    {
+      "path": "03_Results/threshold_calibration.csv",
+      "sha256": "efea5019b8a4be9e1e61d248af45980b067588911a915f93171bebcbd76404bb",
+      "size_bytes": 22068
+    },
+    {
+      "path": "04_Documentation/MODEL_CARD.md",
+      "sha256": "0aef7096b11a2c6eedf7e0858ac3293d8be658d78d635dc09bc8eab3b6e1d58f",
+      "size_bytes": 718
+    },
+    {
+      "path": "04_Documentation/PROBLEM_RECOMMENDATION.pdf",
+      "sha256": "1bf50cd8ffd0db0bd3c95d45371460855885f79ded27f690fddfd4e5100613af",
+      "size_bytes": 211728
+    },
+    {
+      "path": "04_Documentation/README.md",
+      "sha256": "b899a3e1cb5181f25eb605bd0d4b9e6a2f6daae8d5718256482e5d8fac6a5a1e",
+      "size_bytes": 339
+    },
+    {
+      "path": "04_Documentation/TECHNICAL_REPORT.md",
+      "sha256": "a6e6433604ebbf605d346f4dc44d960f7e08012c34e58af828b961813835b632",
+      "size_bytes": 3566
+    },
+    {
+      "path": "04_Documentation/TECHNICAL_REPORT.pdf",
+      "sha256": "bf1cc33dd2c08f20ae13733a1ba5ea98bcec870ee1f2a97193954d4ee8a53883",
+      "size_bytes": 341663
+    },
+    {
+      "path": "05_Screenshots/customer_explorer.png",
+      "sha256": "a5c741a1ffb736c90bb164f14241e87a7f5eaf5517510d62c2f042c9011e603a",
+      "size_bytes": 123030
+    },
+    {
+      "path": "05_Screenshots/model_performance.png",
+      "sha256": "b8fcff7a4d9686175d8ba599c9ed47127cf9426405528713ed6b1acba3a30883",
+      "size_bytes": 115330
+    },
+    {
+      "path": "05_Screenshots/overview.png",
+      "sha256": "f254b020fcd05bf12ea5e911e4e5fd60e8c25e4a09a5d1d05170d6356fa48f55",
+      "size_bytes": 180705
+    },
+    {
+      "path": "05_Screenshots/risk_queue.png",
+      "sha256": "932acf928cca8f83b7c5943d8378287be61741f645923dc1538b925ec242d565",
+      "size_bytes": 125559
+    },
+    {
+      "path": "06_Validation/verify_package.py",
+      "sha256": "000003069dcffdd755059bf930dfd0a9d8bb4774be027c10684604a3eae468e1",
+      "size_bytes": 2562
+    },
+    {
+      "path": "07_Reproduction/benchmark_candidates.py",
+      "sha256": "6422f5660ad59e6d855b814f20f4551749c16c5efc2517770d08f70e47b41bb4",
+      "size_bytes": 10021
+    },
+    {
+      "path": "07_Reproduction/candidate_contract.json",
+      "sha256": "29eb64f9ef05a6b6cbc4ce9a06ef492a3add41ce08923dfcc63662a75068f25c",
+      "size_bytes": 933
+    },
+    {
+      "path": "07_Reproduction/train_final_anomaly_model.py",
+      "sha256": "70baa28757a801f20e4261e28ae778bfb7702babd5de2f742e77da3af50c2d46",
+      "size_bytes": 17491
+    },
+    {
+      "path": "README.md",
+      "sha256": "cd02d552395753b5aa313e1b173753661809ed3cc710f0f003c4bc33451e53b2",
+      "size_bytes": 1742
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "sha256": "4658f6990e4ad19d2898269576d14944a52ce4f9db6c75c64985160a92e8b142",
+      "size_bytes": 611
+    },
+    {
+      "path": "START_HERE.md",
+      "sha256": "70743bfca9b888d5a672fe0435bc13bf0c3774063c3791a87a9018cc5489d56a",
+      "size_bytes": 1451
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "67f184a6ef2dc2f446c5832c85a9ea54019aa0ba481eb2ba8055b97012be2a54",
+      "size_bytes": 176
+    }
+  ],
+  "package": "CashFlowAI_Spare_CashFlow_Anomaly_Detection",
+  "schema_version": "1.0",
+  "total_size_bytes": 28097125
+}

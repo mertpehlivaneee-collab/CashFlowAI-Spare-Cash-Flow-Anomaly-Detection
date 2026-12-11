@@ -1,0 +1,25 @@
+{
+  "decision_threshold": 0.2487669672137042,
+  "feature_count": 64,
+  "final_metrics": {
+    "accuracy": 0.72288875,
+    "average_precision": 0.7544665966369214,
+    "average_precision_lift": 0.4149590966369214,
+    "balanced_accuracy": 0.7445990078257082,
+    "brier_score": 0.14941943461515853,
+    "f1": 0.6655795325122,
+    "log_loss": 0.4611725471089631,
+    "positive_rate": 0.3395075,
+    "precision": 0.5637837050439689,
+    "recall": 0.8122353703526431,
+    "roc_auc": 0.834152544742768,
+    "rows": 800000,
+    "threshold": 0.2487669672137042
+  },
+  "model_type": "LightGBM binary classifier",
+  "problem": "Next-week cash flow outside recent normal range",
+  "project": "CashFlowAI Spare Cash-Flow Anomaly Detection",
+  "synthetic_data_only": true,
+  "test_accessed": false,
+  "training_rows": 6347432
+}

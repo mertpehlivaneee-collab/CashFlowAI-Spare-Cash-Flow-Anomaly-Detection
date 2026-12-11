@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "status": "FROZEN_BEFORE_CANDIDATE_BENCHMARK",
+  "data": {
+    "training_features": "v3/artifacts/r08/training_features_r08.parquet",
+    "feature_manifest": "v3/manifests/r04_feature_groups.json",
+    "component_manifest": "v3/manifests/r08_component_feature_contract.json"
+  },
+  "fit_origin_week_indices_inclusive": [7, 59],
+  "evaluation_origin_week_indices_inclusive": [60, 71],
+  "models": [
+    "prevalence_baseline",
+    "robust_scaled_logistic_regression",
+    "lightgbm_binary"
+  ],
+  "candidates": {
+    "negative_flow": "target_net_eur < 0",
+    "relative_downside": "target_net_eur < rolling_4_median_eur - rolling_8_iqr_eur",
+    "large_deviation": "abs(target_net_eur - rolling_4_median_eur) > rolling_8_iqr_eur"
+  },
+  "primary_metrics": [
+    "roc_auc",
+    "average_precision",
+    "average_precision_lift_over_prevalence"
+  ],
+  "test_access": false,
+  "deep_learning_used": false
+}
